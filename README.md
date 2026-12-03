@@ -1,10 +1,19 @@
-# FAZE MUSIC — Descargas públicas
+# FAZE MUSIC — Descargas oficiales
 
-Repositorio de **solo descargas**: aquí se publican los APK de cada versión de FAZE MUSIC (antes INFINYX; reproductor de música local para Android).
+Reproductor de música para Android creado por Jhoel Alvarado Parcco.
 
-- La propia app lo consulta para **auto-actualizarse** (Ajustes → Buscar actualización) sin cuentas ni tokens.
-- Cada release incluye el APK y su **MD5** (y desde v0.77.0 también **SHA-256**) en las notas para verificar la integridad.
-- El código fuente es privado; este repo no contiene código.
-- Los assets de releases viejas pueden llamarse `INFINYX-vX.Y.Z.apk`; desde v0.77.0 el nombre es `FAZE-MUSIC-vX.Y.Z.apk`. La app acepta cualquier `.apk` de la release.
+## Última versión
 
-Instalación: descarga el APK de la última release, ábrelo y Android lo instalará/actualizará encima (misma firma ⇒ se conservan TODOS tus datos).
+- **[FAZE MUSIC 1.0.0](https://github.com/jhoelalvarado/FAZE-MUSIC-Releases/releases/tag/v1.0.0)** — descarga directa del APK con sus notas completas.
+- **Actualización integrada**: la propia app busca e instala actualizaciones (Ajustes → Buscar actualización), sin cuentas ni tokens.
+- Cada release publica el **APK code**, el **MD5** y el **SHA-256** del archivo para verificar su integridad.
+- **Firma oficial única** (certificado CN=INFINYX): toda actualización se instala encima de la versión que tengas y conserva TODOS tus datos.
+- Las versiones anteriores están archivadas con sus APK y notas conservados; el código fuente es privado y este repositorio solo distribuye descargas.
+
+## Verifica tu descarga (recomendado)
+
+Compara el SHA-256 del APK descargado con el publicado en las notas de la release (con una app verificador de hashes en tu Android). Si no coincide, no lo instales: vuelve a descargarlo solo desde esta página oficial.
+
+## Play Protect
+
+Al instalar un APK fuera de la Play Store, Android puede mostrar una advertencia. Ese aviso no distingue apps seguras de peligrosas: la respuesta correcta es verificar la fuente oficial y el SHA-256 del archivo, no ignorar la advertencia a ciegas.
