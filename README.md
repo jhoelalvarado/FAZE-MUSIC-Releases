@@ -4,7 +4,8 @@ Reproductor de música para Android creado por Jhoel Alvarado Parcco.
 
 ## Última versión
 
-- **[FAZE MUSIC 1.0.0](https://github.com/jhoelalvarado/FAZE-MUSIC-Releases/releases/tag/v1.0.0)** — descarga directa del APK con sus notas completas.
+- **[FAZE MUSIC 1.0.1](https://github.com/jhoelalvarado/FAZE-MUSIC-Releases/releases/tag/v1.0.1)** — descarga directa del APK con sus notas completas (reproducción continua sin repeticiones y mezclas con coherencia musical).
+- **¿Vienes de v1.50.0 o anterior?** Busca la actualización desde la app (Ajustes → Buscar actualización): verás «v1.51.0 — puente de transición», que contiene exactamente el mismo APK que 1.0.1 e instala encima conservando TODOS tus datos. Las apps 1.0.0 o posteriores ignoran ese puente automáticamente.
 - **Actualización integrada**: la propia app busca e instala actualizaciones (Ajustes → Buscar actualización), sin cuentas ni tokens.
 - Cada release publica el **APK code**, el **MD5** y el **SHA-256** del archivo para verificar su integridad.
 - **Firma oficial única** (certificado CN=INFINYX): toda actualización se instala encima de la versión que tengas y conserva TODOS tus datos.
